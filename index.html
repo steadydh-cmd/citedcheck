@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CitedCheck — See why AI search ignores your client</title>
+<meta name="description" content="Free AI search (AEO) visibility check: 5 buyer prompts across ChatGPT and Gemini, competitor citation share, and a white-label report you can hand to your client.">
+<!-- canonical: set to the final host once a domain is chosen -->
+<link rel="canonical" href="https://steadydh-cmd.github.io/citedcheck/">
+<meta property="og:url" content="https://steadydh-cmd.github.io/citedcheck/">
+<meta property="og:site_name" content="CitedCheck">
+<meta property="og:image" content="https://steadydh-cmd.github.io/citedcheck/assets/og.png">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CitedCheck — AI search visibility reports for agencies">
+<meta name="twitter:description" content="Free 5-prompt AEO check across ChatGPT and Gemini. See which competitors get cited instead — then hand your client a white-label report.">
+<meta name="twitter:image" content="https://steadydh-cmd.github.io/citedcheck/assets/og.png">
+<meta property="og:title" content="CitedCheck — AI search visibility reports for agencies">
+<meta property="og:description" content="Free 5-prompt AEO check across ChatGPT and Gemini. See which competitors get cited instead — then hand your client a white-label report.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d6ff3f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='18' font-weight='bold' text-anchor='middle' fill='%230a0b0d'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html"><span class="logo-mark">C</span>CitedCheck</a>
+    <nav class="nav-links">
+      <a href="#sample">Sample report</a>
+      <a href="#inside">What you get</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#check">Free check</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>AI search visibility · AEO</span>
+      <h1>When buyers ask AI, your client <span class="strike">doesn't exist</span>.</h1>
+      <p class="lede">We run the five questions that decide the shortlist across <strong>ChatGPT</strong> and <strong>Gemini</strong>, then show which competitors get named instead — in a report you can put your own logo on.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#check">Run a free check →</a>
+        <a class="btn btn-ghost" href="sample-report.html">See a sample report</a>
+      </div>
+      <p class="microcopy">Free · 5 prompts × 2 models · no account, no card. The report lands in your inbox within 24 hours.</p>
+    </div>
+
+    <div id="check">
+      <div class="check-card">
+        <div class="check-head">
+          <h2>Free AI visibility check</h2>
+          <span class="pill">1 per domain</span>
+        </div>
+        <form id="check-form" novalidate>
+          <div class="field">
+            <label for="brand">Brand name</label>
+            <input id="brand" name="brand" type="text" placeholder="Northwind CRM" autocomplete="organization" required>
+          </div>
+          <div class="field">
+            <label for="domain">Website</label>
+            <input id="domain" name="domain" type="text" placeholder="northwind-crm.com" inputmode="url" autocomplete="url" required>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" placeholder="you@agency.com" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="b2b-saas">B2B SaaS</option>
+                <option value="ecommerce">E-commerce</option>
+                <option value="agency">Agency / consulting</option>
+                <option value="local">Local service</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" id="submit-btn">Send me the free check</button>
+          <p class="form-note">We run this by hand today: 5 live prompts in ChatGPT and Gemini, written up within 24 hours. No sales call, no card.</p>
+          <div class="form-done" id="form-done" role="status"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<section class="sample-sec" id="sample-sec">
+  <div class="wrap">
+    <p class="kicker">What comes back</p>
+    <h2 class="big">One page your client will actually read.</h2>
+    <p class="sub">Below is the free 5-prompt check, filled with sample data for a made-up CRM. The full $29 report runs 30 prompts across three model families and adds the cited sources and the fix list.</p>
+    <div class="sample-wrap">
+  <div class="sample" id="sample">
+    <span class="sample-ribbon">sample data</span>
+    <h3>Northwind CRM</h3>
+    <p class="sub">5 prompts · ChatGPT + Gemini · measured 2026-12-04</p>
+    <div class="score-row">
+      <div class="ring" style="--v:34"><div class="ring-in"><b>34</b><span>/100</span></div></div>
+      <p class="verdict"><b>Mentioned in 1 of 10 answers.</b> Two competitors own 7 of them. The brand is absent from every “best CRM for…” prompt.</p>
+    </div>
+    <table class="mini-table">
+      <thead><tr><th>Prompt</th><th>ChatGPT</th><th>Gemini</th></tr></thead>
+      <tbody>
+        <tr><td class="q">best CRM for a small sales team</td><td><span class="chip no">missing</span></td><td><span class="chip no">missing</span></td></tr>
+        <tr><td class="q">HubSpot alternatives for startups</td><td><span class="chip part">#6</span></td><td><span class="chip no">missing</span></td></tr>
+        <tr><td class="q">CRM with built-in email sequences</td><td><span class="chip no">missing</span></td><td><span class="chip no">missing</span></td></tr>
+        <tr><td class="q">cheapest CRM with an open API</td><td><span class="chip yes">named</span></td><td><span class="chip no">missing</span></td></tr>
+        <tr><td class="q">CRM for B2B SaaS under $50/user</td><td><span class="chip no">missing</span></td><td><span class="chip no">missing</span></td></tr>
+      </tbody>
+    </table>
+    <div class="bars">
+      <div class="bar-row rival"><span>Attio</span><span class="bar"><i style="width:42%"></i></span><span>42%</span></div>
+      <div class="bar-row rival"><span>Folk</span><span class="bar"><i style="width:28%"></i></span><span>28%</span></div>
+      <div class="bar-row rival"><span>Pipedrive</span><span class="bar"><i style="width:16%"></i></span><span>16%</span></div>
+      <div class="bar-row you"><span><b>Northwind</b></span><span class="bar"><i style="width:6%"></i></span><span>6%</span></div>
+    </div>
+    <div class="sample-foot">
+      <span>Share of AI answer citations · 10 answers</span>
+      <a href="sample-report.html">Open the full sample →</a>
+    </div>
+  </div>
+    </div>
+    <p class="sample-note">Sample data for a fictional brand. Your report carries your client's numbers, the prompts, the models and the date it was run.</p>
+  </div>
+</section>
+
+<section id="inside" class="light">
+  <div class="wrap">
+    <p class="kicker">Inside the report</p>
+    <h2 class="big">A deliverable, not a dashboard login.</h2>
+    <p class="sub">Agencies resell work, not tools. Every report is built to be forwarded to a client — your logo on the cover, their brand in the data, and a list of fixes they can act on this week.</p>
+    <div class="deliverables">
+      <div class="d-item"><span class="tick">✓</span><div><b>30 prompts, 3 model families</b><span>The 5-prompt free check, expanded to the queries that map to real buying intent.</span></div></div>
+      <div class="d-item"><span class="tick">✓</span><div><b>Competitor citation share</b><span>Who gets named instead of your client, with the share of answers each one owns.</span></div></div>
+      <div class="d-item"><span class="tick">✓</span><div><b>Cited sources</b><span>The pages the models actually leaned on — usually reviews, listicles and docs, rarely the homepage.</span></div></div>
+      <div class="d-item"><span class="tick">✓</span><div><b>10 prioritised fixes</b><span>Written as work you can bill: pages to publish, schema to add, listings to correct.</span></div></div>
+      <div class="d-item"><span class="tick">✓</span><div><b>Method appendix</b><span>Prompts, models, dates and locale printed on the report, so the numbers survive scrutiny.</span></div></div>
+      <div class="d-item"><span class="tick">✓</span><div><b>White-label PDF</b><span>Your logo and colour, no CitedCheck branding. Send it as your own audit.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 class="big">Three steps, no new workflow.</h2>
+    <p class="sub">Nothing to install, nothing to connect to the client's site.</p>
+    <div class="steps">
+      <div class="step">
+        <p class="n">01 / SEND</p>
+        <h3>Send the brand and domain</h3>
+        <p>Use the form above. One free check per domain; no card, no account, no calendar link.</p>
+      </div>
+      <div class="step">
+        <p class="n">02 / MEASURE</p>
+        <h3>We ask the models</h3>
+        <p>5 prompts are run in ChatGPT and Gemini with a clean session, and every brand mention and cited URL is recorded.</p>
+      </div>
+      <div class="step">
+        <p class="n">03 / SEND ON</p>
+        <h3>Forward the report</h3>
+        <p>You get the PDF with the raw answers attached. Upgrade to the $29 report for 30 prompts and your logo on the cover.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <p class="kicker">Pricing</p>
+    <h2 class="big">Cheaper than the call you'd bill for it.</h2>
+    <p class="sub">Peec starts at $95/month for the same category of data. This is priced for the audit you attach to a retainer, not for an enterprise procurement cycle.</p>
+    <div class="pricing">
+      <div class="price">
+        <h3>Free check</h3>
+        <p class="amount">$0</p>
+        <ul>
+          <li>5 prompts · 2 models</li>
+          <li>Mention count and competitor share</li>
+          <li>Delivered by email within 24h</li>
+          <li>One per domain</li>
+        </ul>
+        <a class="btn btn-ghost" href="#check">Start free</a>
+      </div>
+      <div class="price feature">
+        <span class="tag">Most agencies start here</span>
+        <h3 style="margin-top:12px">Single report</h3>
+        <p class="amount">$29 <small>/ one report</small></p>
+        <ul>
+          <li>30 prompts · 3 model families</li>
+          <li>Top 3 competitors compared</li>
+          <li>Cited URLs + 10 prioritised fixes</li>
+          <li>White-label PDF with your logo</li>
+        </ul>
+        <a class="btn btn-primary" href="#check">Order a report</a>
+      </div>
+      <div class="price">
+        <h3>Monitoring</h3>
+        <p class="amount">$19 <small>/ month</small></p>
+        <ul>
+          <li>Weekly re-measurement</li>
+          <li>Change alerts when a brand drops out</li>
+          <li>Unlimited white-label reports</li>
+          <li>Up to 3 brands</li>
+        </ul>
+        <a class="btn btn-ghost" href="#check">Join the queue</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="light">
+  <div class="wrap faq">
+    <p class="kicker">Questions</p>
+    <h2 class="big">The things agencies ask first.</h2>
+    <details open>
+      <summary>Is this just a ChatGPT prompt I could run myself?</summary>
+      <p>You could — and if you only need one answer, you should. The work is in repeating it the same way every time, across several models, and turning the output into something a client will pay to read. That's the part we remove from your week.</p>
+    </details>
+    <details>
+      <summary>AI answers change every day. How is this a measurement?</summary>
+      <p>Each report states the prompts, the models, the date and the locale it was run in, and the raw answers are attached. A single run is a snapshot, not a ranking — that is why the monitoring plan re-runs weekly and reports the change, not just the level.</p>
+    </details>
+    <details>
+      <summary>Do you need access to my client's site or analytics?</summary>
+      <p>No. Everything is measured from the outside, using the public pages and the public AI answers. No tracking code, no Search Console access, no client call.</p>
+    </details>
+    <details>
+      <summary>Can I put my own logo on it?</summary>
+      <p>Yes. The $29 report and the monitoring plan both produce a white-label PDF: your logo, your colour, no CitedCheck branding on the client-facing pages.</p>
+    </details>
+    <details>
+      <summary>What if the brand isn't mentioned at all?</summary>
+      <p>That is the most common result, and the most useful one: it turns "we should look at AI search" into a concrete gap with named competitors and a fix list. The report still ships, with the zero-visibility baseline documented.</p>
+    </details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>Get your first check free.</h2>
+        <p>One domain, five prompts, two models. Back in your inbox within 24 hours.</p>
+      </div>
+      <a class="btn" href="#check">Run the free check →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>© 2026 CitedCheck</div>
+    <div class="foot-links">
+      <a href="sample-report.html">Sample report</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
