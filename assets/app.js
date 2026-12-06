@@ -3,7 +3,7 @@
  * Until then the page stays in demo mode and says so, instead of silently dropping leads.
  */
 window.CITEDCHECK = window.CITEDCHECK || {
-  // Live intake: Google Form "CitedCheck — Free AI visibility check" (steaddh@gmail.com)
+  // Live intake: Google Form "CitedCheck — Free AI visibility check" (owned by the site inbox)
   formAction: "https://docs.google.com/forms/d/e/1FAIpQLSd0sGZ-8zznFdG7e2N2GE0ZbE8JIKgVCEF_IQ0RMrkGkaUX9Q/formResponse",
   entries: { brand: "entry.448997351", domain: "entry.787480988", email: "entry.147628358", category: "entry.326458770", note: "entry.936452239" },
   fbzx: "3690286968188139929", // Google Form response token (hidden field in the published form)
@@ -158,6 +158,8 @@ window.CITEDCHECK = window.CITEDCHECK || {
     btn.style.display = 'none';
     show('ok', '<b>You\'re in the queue.</b> We\'ll run 5 prompts across ChatGPT and Gemini for '
       + els.brand.value.trim() + ' and email the report to ' + els.email.value.trim()
-      + ' within 24 hours. Reply to that email if you want the $29 report instead.');
+      + ' within 24 hours. There\'s no automatic confirmation, so the report itself is the next thing '
+      + 'you\'ll get from us. Want the full $29 report instead? Write to '
+      + '<a href="mailto:hellomoon7777@gmail.com">hellomoon7777@gmail.com</a> with your domain.');
   }
 })();
