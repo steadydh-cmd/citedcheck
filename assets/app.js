@@ -6,6 +6,7 @@ window.CITEDCHECK = window.CITEDCHECK || {
   // Live intake: Google Form "CitedCheck — Free AI visibility check" (steaddh@gmail.com)
   formAction: "https://docs.google.com/forms/d/e/1FAIpQLSd0sGZ-8zznFdG7e2N2GE0ZbE8JIKgVCEF_IQ0RMrkGkaUX9Q/formResponse",
   entries: { brand: "entry.448997351", domain: "entry.787480988", email: "entry.147628358", category: "entry.326458770", note: "entry.936452239" },
+  fbzx: "3690286968188139929", // Google Form response token (hidden field in the published form)
   fallbackEmail: "",           // optional: opens the visitor's mail client
   demo: false
 };
@@ -83,16 +84,12 @@ window.CITEDCHECK = window.CITEDCHECK || {
 
     var payload = { brand: brand, domain: domain, email: email, category: category };
 
-    // 1) real endpoint
+    // 1) real endpoint — native form POST into a hidden iframe (no CORS, same as a real submit)
     if (cfg.formAction && cfg.entries && cfg.entries.email) {
-      var body = new URLSearchParams();
-      Object.keys(cfg.entries).forEach(function (k) {
-        if (cfg.entries[k] && payload[k] != null) { body.append(cfg.entries[k], payload[k]); }
-      });
       btn.disabled = true;
       btn.textContent = 'Sending…';
-      fetch(cfg.formAction, { method: 'POST', mode: 'no-cors', body: body })
-        .then(function () { succeed(); }, function () { succeed(); });
+      postToForm(payload);
+      window.setTimeout(succeed, 900);
       return;
     }
 
@@ -115,6 +112,44 @@ window.CITEDCHECK = window.CITEDCHECK || {
     show('warn', '<b>Demo mode.</b> This is a local preview, so the request was kept in this browser only. '
       + 'Connect the form endpoint before sending traffic: the details are ready to copy.');
   });
+
+  function postToForm(payload) {
+    var frameName = 'cc-sink';
+    var frame = document.getElementById(frameName);
+    if (!frame) {
+      frame = document.createElement('iframe');
+      frame.name = frameName;
+      frame.id = frameName;
+      frame.setAttribute('title', 'form submission');
+      frame.style.cssText = 'position:absolute;width:0;height:0;border:0;visibility:hidden';
+      document.body.appendChild(frame);
+    }
+    var fields = {};
+    Object.keys(cfg.entries).forEach(function (k) {
+      if (cfg.entries[k] && payload[k] != null) { fields[cfg.entries[k]] = payload[k]; }
+    });
+    if (cfg.fbzx) {
+      fields.fvv = '1';
+      fields.pageHistory = '0';
+      fields.fbzx = cfg.fbzx;
+    }
+    var f = document.createElement('form');
+    f.action = cfg.formAction;
+    f.method = 'POST';
+    f.target = frameName;
+    f.acceptCharset = 'UTF-8';
+    f.style.display = 'none';
+    Object.keys(fields).forEach(function (name) {
+      var i = document.createElement('input');
+      i.type = 'hidden';
+      i.name = name;
+      i.value = fields[name];
+      f.appendChild(i);
+    });
+    document.body.appendChild(f);
+    f.submit();
+    window.setTimeout(function () { if (f.parentNode) { f.parentNode.removeChild(f); } }, 5000);
+  }
 
   function succeed() {
     btn.disabled = false;
