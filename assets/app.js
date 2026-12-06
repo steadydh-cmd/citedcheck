@@ -69,7 +69,9 @@ window.CITEDCHECK = window.CITEDCHECK || {
     var brand = els.brand.value.trim();
     var domain = cleanDomain(els.domain.value);
     var email = els.email.value.trim();
-    var category = els.category.value;
+    var category = (els.category.options[els.category.selectedIndex]
+      ? els.category.options[els.category.selectedIndex].text
+      : els.category.value).trim();
     var ok = true;
 
     if (!brand) { err(els.brand, 'Add the brand name you want checked.'); ok = false; }
