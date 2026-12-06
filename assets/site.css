@@ -200,3 +200,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);f
 body .wrap h1,body .wrap h2,body .wrap h3,body .wrap h4,body .wrap .big{color:inherit}
 body .wrap .sample h3{color:#14161a}
 body .wrap .cta-band h2{color:#0a0b0d}
+
+/* price ladder note */
+.tier-note{font-size:13px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+.tier-note a{color:var(--acid)}

@@ -1,0 +1,28 @@
+# CitedCheck
+
+> AI search visibility (AEO) checks and white-label reports. We run the buyer questions that decide a
+> shortlist across ChatGPT, Gemini and Perplexity, record which brands and URLs are cited, and turn the
+> result into a report an agency can hand to a client.
+
+## What it does
+- Measures how often a brand is named in AI answers to buyer-intent prompts.
+- Compares that against competitors by share of answers naming each brand.
+- Lists the pages the models cite, and the fixes that would make the brand citeable.
+- Delivers a white-label PDF: the agency's logo, the client's numbers, prompts and date on the report.
+
+## Prices
+- Free check: 5 prompts across 2 models, one per domain, delivered by email within 24 hours.
+- Single-site snapshot: $9, 10 prompts across 2 models, competitor share, 5 ranked fixes, 48 hours.
+- Full report: $29, 30 prompts across 3 model families, cited sources, 10 prioritised fixes, white-label.
+- Monitoring: $19/month, weekly re-measurement with the change reported.
+
+## Links
+- [Landing page](https://steadydh-cmd.github.io/citedcheck/): what is measured, pricing, FAQ, free check form
+- [Sample report](https://steadydh-cmd.github.io/citedcheck/sample-report.html): a full $29 report for a fictional CRM brand
+
+## Notes
+- Method: fixed prompt set, clean session per prompt per model, no personalisation; prompts, models,
+  locale and date printed on every report, raw answers attached.
+- Scope: measured from outside. No site access, no analytics access, no tracking code.
+- A single run is a snapshot, not a ranking. Monitoring exists because AI answers move.
+- Contact: hellomoon7777@gmail.com
