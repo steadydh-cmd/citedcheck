@@ -17,8 +17,8 @@
 - Monitoring: $19/month, weekly re-measurement with the change reported.
 
 ## Links
-- [Landing page](https://steadydh-cmd.github.io/citedcheck/): what is measured, pricing, FAQ, free check form
-- [Sample report](https://steadydh-cmd.github.io/citedcheck/sample-report.html): a full $29 report for a fictional CRM brand
+- [Landing page](https://getcitedcheck.com/): what is measured, pricing, FAQ, free check form
+- [Sample report](https://getcitedcheck.com/sample-report.html): a full $29 report for a fictional CRM brand
 - [Snapshot checkout](https://payhip.com/b/hR4s3): the $9 single-site snapshot, card or PayPal
 - [Seoul Scope store](https://payhip.com/seoulscope): the Korea-market checklists published by the same publisher
 

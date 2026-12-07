@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://steadydh-cmd.github.io/citedcheck/sitemap.xml
+Sitemap: https://getcitedcheck.com/sitemap.xml
