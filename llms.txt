@@ -13,13 +13,14 @@
 ## Prices
 - Free check: 5 prompts across 2 models, one per domain, delivered by email within 24 hours.
 - Single-site snapshot: $9, 10 prompts across 2 models, competitor share, 5 ranked fixes, 48 hours. Card or PayPal checkout at https://payhip.com/b/hR4s3.
-- Full report: $29, 30 prompts across 3 model families, cited sources, 10 prioritised fixes, white-label.
+- Full report: $29, 30 prompts across 3 model families, cited sources, 10 prioritised fixes, white-label. Card or PayPal checkout at https://payhip.com/b/rWByD.
 - Monitoring: $19/month, weekly re-measurement with the change reported.
 
 ## Links
 - [Landing page](https://getcitedcheck.com/): what is measured, pricing, FAQ, free check form
 - [Sample report](https://getcitedcheck.com/sample-report.html): a full $29 report for a fictional CRM brand
 - [Snapshot checkout](https://payhip.com/b/hR4s3): the $9 single-site snapshot, card or PayPal
+- [Full report checkout](https://payhip.com/b/rWByD): the $29 30-prompt white-label audit, card or PayPal
 - [Seoul Scope store](https://payhip.com/seoulscope): the Korea-market checklists published by the same publisher
 
 ## Notes
