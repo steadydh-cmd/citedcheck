@@ -156,10 +156,20 @@ window.CITEDCHECK = window.CITEDCHECK || {
     btn.textContent = 'Send me the free check';
     form.querySelectorAll('input, select, button').forEach(function (el) { el.disabled = true; });
     btn.style.display = 'none';
+    if (window.umami && typeof window.umami.track === 'function') {
+      window.umami.track('free-check-submit', { category: els.category.options[els.category.selectedIndex]
+        ? els.category.options[els.category.selectedIndex].text : '' });
+    }
     show('ok', '<b>You\'re in the queue.</b> We\'ll run 5 prompts across ChatGPT and Gemini for '
-      + els.brand.value.trim() + ' and email the report to ' + els.email.value.trim()
-      + ' within 24 hours. There\'s no automatic confirmation, so the report itself is the next thing '
-      + 'you\'ll get from us. Want the full $29 report instead? Write to '
-      + '<a href="mailto:hellomoon7777@gmail.com">hellomoon7777@gmail.com</a> with your domain.');
+      + els.brand.value.trim() + ' and email the check to ' + els.email.value.trim()
+      + ' within one business day (Mon\u2013Fri). A confirmation is on its way to that inbox now \u2014 '
+      + 'if it is not there in a few minutes, check the spam folder before writing to '
+      + '<a href="mailto:hellomoon7777@gmail.com">hellomoon7777@gmail.com</a>.'
+      + '<div style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14)">'
+      + '<b>Do not want to wait for the queue?</b> The $9 snapshot runs 10 prompts across 2 models, '
+      + 'names the competitors taking your place, and comes back in 48 hours: '
+      + '<a href="https://payhip.com/b/hR4s3?utm_source=getcitedcheck&amp;utm_medium=free-check-thanks&amp;utm_campaign=precheck-9" '
+      + 'data-umami-event="buy-9" data-umami-event-location="free-check-thanks" target="_blank" rel="noopener">get the $9 snapshot</a>. '
+      + 'Or look at the <a href="sample-report.html">sample report</a> first.</div>');
   }
 })();

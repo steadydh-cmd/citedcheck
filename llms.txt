@@ -11,7 +11,7 @@
 - Delivers a white-label PDF: the agency's logo, the client's numbers, prompts and date on the report.
 
 ## Prices
-- Free check: 5 prompts across 2 models, one per domain, delivered by email within 24 hours.
+- Free check: 5 prompts across 2 models, one per domain, delivered by email within one business day (Mon–Fri).
 - Single-site snapshot: $9, 10 prompts across 2 models, competitor share, 5 ranked fixes, 48 hours. Card or PayPal checkout at https://payhip.com/b/hR4s3.
 - Full report: $29, 30 prompts across 3 model families, cited sources, 10 prioritised fixes, white-label. Card or PayPal checkout at https://payhip.com/b/rWByD.
 - Monitoring: $19/month, weekly re-measurement with the change reported.
